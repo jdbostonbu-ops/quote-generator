@@ -1,4 +1,4 @@
-# 📘 Quote Generator Demo
+# 📘 Quote Generator Verbal Mini Demo
 
 ## 🧠 Overview
 
